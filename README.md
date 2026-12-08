@@ -20,5 +20,4 @@ I work in web development, mostly TypeScript and Node.js. I started with C++ on 
 
 ## Contact
 
-[daniel.developer.make@gmail.com](mailto:daniel.developer.make@gmail.com)<br>
-[LinkedIn](https://www.linkedin.com/in/daniel-andino-camacho/)
+[daniel.developer.make@gmail.com](mailto:daniel.developer.make@gmail.com)
