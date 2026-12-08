@@ -22,7 +22,7 @@ Most of my open-source work follows one rule: keep the hard part small. **[fup-n
 **[json-simple](https://github.com/daniel1zzz/json-simple)** — a JSON reader and writer for C++ with exactly the functions you need, and no more.  
 <sub>C++ · [Source](https://github.com/daniel1zzz/json-simple)</sub>
 
-**[winape_load](https://github.com/daniel1zzz/winape_load)** — scripts that make CPCTelera `.dsk` images run on Windows, even from WSL.  
+**[winape_load](https://github.com/daniel1zzz/winape_load)** — scripts that make CPCTelera .dsk images run on Windows, even from WSL.  
 <sub>Batch · CPCTelera · [Source](https://github.com/daniel1zzz/winape_load)</sub>
 
 ### 03 · Stack
