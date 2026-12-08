@@ -16,38 +16,14 @@ Most of my open-source work follows one rule: keep the hard part small. **[fup-n
 
 ### 02 · Selected work
 
-<table width="100%" style="border-collapse:collapse">
-  <tr>
-    <td width="28%" valign="top" style="border:none;border-top:1px solid rgba(128,128,128,.25);padding:16px 20px 16px 0">
-      <a href="https://github.com/daniel1zzz/linkto"><b>linkto</b></a><br>
-      <sub>JavaScript · MySQL</sub>
-    </td>
-    <td valign="top" style="border:none;border-top:1px solid rgba(128,128,128,.25);padding:16px 0">
-      A two-step link shortener with no ads and no noise.
-      <br><sub><a href="http://link-to.rf.gd/">Demo</a> · <a href="https://github.com/daniel1zzz/linkto">Source</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="28%" valign="top" style="border:none;border-top:1px solid rgba(128,128,128,.25);padding:16px 20px 16px 0">
-      <a href="https://github.com/daniel1zzz/json-simple"><b>json-simple</b></a><br>
-      <sub>C++</sub>
-    </td>
-    <td valign="top" style="border:none;border-top:1px solid rgba(128,128,128,.25);padding:16px 0">
-      A JSON reader and writer for C++ with exactly the functions you need, and no more.
-      <br><sub><a href="https://github.com/daniel1zzz/json-simple">Source</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="28%" valign="top" style="border:none;border-top:1px solid rgba(128,128,128,.25);padding:16px 20px 16px 0">
-      <a href="https://github.com/daniel1zzz/winape_load"><b>winape_load</b></a><br>
-      <sub>Batch · CPCTelera</sub>
-    </td>
-    <td valign="top" style="border:none;border-top:1px solid rgba(128,128,128,.25);padding:16px 0">
-      Scripts that make CPCTelera <code>.dsk</code> images run on Windows, even from WSL.
-      <br><sub><a href="https://github.com/daniel1zzz/winape_load">Source</a></sub>
-    </td>
-  </tr>
-</table>
+**[linkto](https://github.com/daniel1zzz/linkto)** — a two-step link shortener with no ads and no noise.  
+<sub>JavaScript · MySQL · [Demo](http://link-to.rf.gd/) · [Source](https://github.com/daniel1zzz/linkto)</sub>
+
+**[json-simple](https://github.com/daniel1zzz/json-simple)** — a JSON reader and writer for C++ with exactly the functions you need, and no more.  
+<sub>C++ · [Source](https://github.com/daniel1zzz/json-simple)</sub>
+
+**[winape_load](https://github.com/daniel1zzz/winape_load)** — scripts that make CPCTelera `.dsk` images run on Windows, even from WSL.  
+<sub>Batch · CPCTelera · [Source](https://github.com/daniel1zzz/winape_load)</sub>
 
 ### 03 · Stack
 
