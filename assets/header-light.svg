@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Daniel Andino — Software Engineer">
+  <rect width="1200" height="240" fill="#FAFAF8"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="64" y="53" width="7" height="7" fill="#C2410C"/>
+    <text x="84" y="61" font-size="12" letter-spacing="2.6" fill="#6E7681">SOFTWARE ENGINEER · FLORIDA</text>
+  </g>
+
+  <text x="62" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="80" letter-spacing="-2" fill="#16181D">Daniel Andino</text>
+
+  <line x1="64" y1="196" x2="1136" y2="196" stroke="rgba(22,24,29,0.14)" stroke-width="1"/>
+  <line x1="64" y1="196" x2="132" y2="196" stroke="#C2410C" stroke-width="1"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2">
+    <rect x="856" y="40" width="280" height="40" rx="4" fill="none" stroke="rgba(22,24,29,0.20)"/>
+    <text x="872" y="65" fill="#6E7681">WEB</text>
+
+    <rect x="936" y="92" width="200" height="40" rx="4" fill="none" stroke="rgba(22,24,29,0.20)"/>
+    <text x="952" y="117" fill="#6E7681">RUNTIME</text>
+
+    <rect x="1006" y="144" width="130" height="40" rx="4" fill="rgba(194,65,12,0.07)" stroke="rgba(194,65,12,0.45)"/>
+    <text x="1022" y="169" fill="#C2410C">SILICON</text>
+  </g>
+</svg>
