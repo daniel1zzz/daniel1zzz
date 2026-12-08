@@ -1,38 +1,26 @@
-## 👋 _Hi_, **I'm Daniel**
+# Daniel Andino
 
-###
+**Software engineer** · Florida
 
-# 👨‍💻 `Software Engineer`
+I build for the web, and spend the rest of my time asking how the machine underneath works — compilers, drivers, old hardware. Meticulous by default, minimal when it counts.
 
-<div align="center">
-  <img height="360" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExczE4NnMzZzNsdGV0aGNnM2p0YnJjeXIyeWFqZGJna2RtdzNjbDQ4ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif"  />
-</div>
+---
 
-###
+### Focus
 
-A little bit of my story is that I started learning to program in `C++` on an **_Arduino_**. I continued learning today, I am a web programmer and passionate about **low-level** development, **device drivers**, **compilers**, **machines**, etc. Continue and now, on a more professional level, I discovered the world of **Web Development**.
+**[fup-node](https://github.com/daniel1zzz/fup-node)** — file uploads for Node.js that don't care which framework or storage you use.
+[Docs](https://daniel1zzz.github.io/fup-node/) · [Tester](https://github.com/daniel1zzz/fup-node-tester) · [Example](https://github.com/daniel1zzz/fup-node-example)
 
-If something characterizes me, it is wanting to understand how things work internally. It's my obsession 🫡.
+### Selected work
 
-###
+**[linkto](https://github.com/daniel1zzz/linkto)** — a two-step link shortener, no ads. HTML, CSS, JS, MySQL.
+**[json-simple](https://github.com/daniel1zzz/json-simple)** — a small, complete JSON reader and writer for C++.
+**[winape_load](https://github.com/daniel1zzz/winape_load)** — scripts that make CPCTelera `.dsk` images run on Windows.
 
+### Tools
 
+`TypeScript` `JavaScript` `Node.js` `Astro` `C++` `C` `Arduino`
 
-### 🧪 **Projects**
+### Contact
 
-###
-
-<h3 align="left">🌐 Let's Connect</h3>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/daniel-andino-camacho/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:daniel.developer.make@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-</div>
-
-###
+[LinkedIn](https://www.linkedin.com/in/daniel-andino-camacho/) · [daniel.developer.make@gmail.com](mailto:daniel.developer.make@gmail.com) · [Repositories](https://github.com/daniel1zzz?tab=repositories)
